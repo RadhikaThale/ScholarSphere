@@ -198,7 +198,5 @@ http://127.0.0.1:8000/docs
 
 
 
-\## Note
 
-This implementation uses extractive question answering with lexical retrieval through SQLite FTS5 and BM25. It does not currently use a generative LLM or vector database.
 
